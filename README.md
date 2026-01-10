@@ -1,10 +1,11 @@
-<!-- Header -->
-<h1 align="center">
-  Hi, I'm Koushik Yadagiri 👋
-</h1>
+<!-- =======================
+     GitHub Profile README
+     ======================= -->
+
+<h1 align="center">Hi, I'm Koushik Yadagiri 👋</h1>
 
 <p align="center">
-  <b>Junior GenAI / ML Engineer</b> • Python • RAG • Embeddings • LLM APIs • Cost Optimization
+  <b>Junior GenAI / ML Engineer</b> • Python • RAG • Embeddings • LLM APIs • Semantic Caching
 </p>
 
 <p align="center">
@@ -14,85 +15,87 @@
   <a href="https://github.com/koushik1124">
     <img src="https://img.shields.io/badge/GitHub-koushik1124-black?style=for-the-badge&logo=github" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:nagakoushikyadagiri1@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2500&pause=800&center=true&vCenter=true&width=850&lines=Building+production-style+GenAI+systems+with+Python;RAG+%7C+Embeddings+%7C+Semantic+Caching+%7C+LLM+Routing;Open+to+Junior+AI%2FGenAI%2FML+roles+(6%E2%80%9312+LPA)" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2200&pause=700&center=true&vCenter=true&width=900&lines=Building+production-style+GenAI+systems+with+Python;RAG+%7C+Embeddings+%7C+LLM+Routing+%7C+Semantic+Caching;Open+to+Entry-Level+GenAI%2FML%2FPython+roles" />
 </p>
-
----
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=70&color=gradient&section=header"/>
 
-## 🚀 About Me
-🎓 BTech CSE (3rd Year)  
-🤖 Focused on **GenAI / Machine Learning engineering**  
-🧠 I build **real-world AI products**: RAG systems, embeddings search, caching, analytics dashboards  
-🎯 Actively seeking **Junior AI / GenAI / ML Engineer** roles (**6–12 LPA**)
+---
+
+## 👨‍💻 About Me
+- 🎓 **B.Tech (CSE)** — Expected Graduation **2026**
+- 🤖 Focus: **GenAI / ML Engineering** (RAG systems, embeddings search, API optimization)
+- 🧠 I enjoy building **production-like AI tools** with real-world constraints: cost, latency, monitoring, and clean UX
 
 ---
 
-## 🏆 Featured Project (Top Priority)
-### ✅ AI API Cost Optimizer (LLM Cost + Latency Reduction)
-A production-inspired system to reduce LLM API cost using:
-- 🔥 **Semantic Caching** (embeddings + similarity threshold)
-- ⚡ **Smart Routing** (choose cheap model vs expensive model)
-- 📊 **Usage Analytics Dashboard** (token + cost tracking)
-- 🛡️ Retry logic + monitoring-ready structure
+## 🚀 Featured Project
+### ✅ AI API Cost Optimizer — LLM Cost + Latency Reduction
+A production-inspired system designed to reduce LLM API usage cost and response time.
 
-📌 **Repo:** (paste link here once you want)
+**Key Features**
+- 🔥 **Semantic Caching** using embeddings + similarity thresholds  
+- ⚡ **Smart Routing** between cheaper & expensive LLM models  
+- 📊 **Usage Analytics Dashboard** (tokens, cost, model usage trends)  
+- 🛡️ Retry logic + clean API structure (monitoring-ready)
+
+**Impact (example metrics — replace with your actual numbers)**
+- Reduced repeated LLM calls by **~30–40%** using semantic caching  
+- Improved response latency by **~20%** on repeated queries  
+
+📌 **Repo:** https://github.com/koushik1124/ai-api-cost-optimizer   
 
 ---
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient"/>
 
-## 🛠️ Skills & Tools (Recruiter Keywords)
-**Languages:** Python, C, SQL (Basics)  
-**GenAI:** RAG, Prompt Engineering, LLM APIs, Embeddings, Semantic Search, Token/Cost Optimization  
-**Frameworks/Tools:** Streamlit, Flask/FastAPI, Git, GitHub, Docker, Firebase  
-**Databases:** MySQL, MongoDB  
-**Other:** REST APIs, Deployment Basics, Linux Basics
+## 🛠️ Skills
+**Strong**
+- Python, Git/GitHub
+- RAG, Embeddings, Semantic Search
+- Prompt Engineering, LLM API integration
+- Streamlit dashboards, analytics
+
+**Familiar**
+- FastAPI / Flask
+- SQL basics
+- Docker basics
+- Cloud basics (AWS/Firebase)
 
 ---
 
-## 🧩 Tech Stack Badges
+## 🧩 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,streamlit,git,github,docker,mysql,mongodb,linux,aws,firebase" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,streamlit,git,github,docker,mysql,mongodb,linux" />
 </p>
 
 ---
 
-## 📌 What I'm Looking For
-✅ **Junior AI Engineer / GenAI Engineer / ML Engineer / Python Developer (AI)**  
-✅ Remote / Hybrid / On-site (India)  
-
----
-
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=koushik1124&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=koushik1124&layout=compact&theme=tokyonight" height="165"/>
-</p>
+## 📌 Open To
+✅ Entry-level roles in:
+- Junior AI Engineer / GenAI Engineer  
+- ML Engineer (Fresher)  
+- Python Developer (AI/ML tools)
 
 ---
 
 ## 🌱 Currently Building
-- ⚙️ **GenAI Systems**: semantic cache + routing + monitoring  
-- 🤖 **RAG Chatbots** with embeddings + retrieval pipelines  
-- 📊 Dashboards for **AI usage analytics**
+- **AI API Cost Optimizer v2:** improved caching strategy (TTL + eviction) + better analytics
+- **RAG chatbot upgrade:** reranking + citations + chunking experiments
+- **Monitoring layer:** token usage tracking, failure logs, latency insights
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 <p align="center">
   <a href="https://in.linkedin.com/in/koushik-yadagiri-bb3a14218">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/koushik1124">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
 
