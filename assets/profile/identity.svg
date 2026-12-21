@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-labelledby="id-title id-desc">
+  <title id="id-title">Koushik Yadagiri — AI Engineer</title>
+  <desc id="id-desc">Personal identity card for Koushik Yadagiri, AI Engineer specializing in Python, Generative AI, and Backend Development, based in Hyderabad, India.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="55%" stop-color="#0E141D"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="topEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="38%" stop-color="#58A6FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.35"/>
+    </linearGradient>
+    <radialGradient id="subtleGlow" cx="12%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#58A6FF" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="146" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base card -->
+    <rect x="1" y="1" width="878" height="146" rx="14" fill="url(#bg)"/>
+    <rect x="1" y="1" width="878" height="146" rx="14" fill="url(#subtleGlow)"/>
+    <rect x="460" y="1" width="420" height="146" fill="url(#gridDots)"/>
+
+    <!-- Minimal circuit decoration on right -->
+    <g fill="none" stroke="#22D3EE" stroke-opacity="0.18" stroke-width="1.2">
+      <path d="M 650 148 L 650 118 L 690 78 L 760 78"/>
+      <path d="M 700 148 L 700 126 L 732 94 L 840 94"/>
+      <path d="M 760 0 L 760 30 L 792 62 L 880 62"/>
+      <circle cx="760" cy="78" r="3" fill="#22D3EE" fill-opacity="0.30"/>
+      <circle cx="840" cy="94" r="2.5" fill="#58A6FF" fill-opacity="0.30"/>
+      <circle cx="760" cy="30" r="2.5" fill="#22D3EE" fill-opacity="0.25"/>
+    </g>
+
+    <!-- Top highlight edge -->
+    <rect x="24" y="1" width="520" height="1.5" fill="url(#topEdge)"/>
+
+    <!-- Left cyan accent bar -->
+    <rect x="1" y="28" width="3.5" height="92" rx="1.75" fill="url(#leftBar)"/>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="1" y="1" width="878" height="146" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Name -->
+  <text x="36" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="#F0F6FC" letter-spacing="-0.6">Koushik Yadagiri</text>
+
+  <!-- Role line -->
+  <circle cx="42" cy="90" r="3.5" fill="#22D3EE"/>
+  <text x="54" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#22D3EE" letter-spacing="0.2">AI Engineer</text>
+
+  <!-- Specializations -->
+  <text x="36" y="122" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8B949E" letter-spacing="0.2">Python  &#x2022;  Generative AI  &#x2022;  Backend Development</text>
+
+  <!-- Location pill -->
+  <g transform="translate(674, 34)">
+    <rect x="0" y="0" width="170" height="32" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <g transform="translate(15, 8)" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 1.5C5.2 1.5 3 3.7 3 6.5c0 3.7 5 8 5 8s5-4.3 5-8c0-2.8-2.2-5-5-5z"/>
+      <circle cx="8" cy="6.5" r="1.7" fill="#58A6FF" stroke="none"/>
+    </g>
+    <text x="38" y="20.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#C9D1D9">Hyderabad, India</text>
+  </g>
+</svg>

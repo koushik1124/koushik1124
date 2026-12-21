@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="256" viewBox="0 0 480 256" role="img" aria-labelledby="ar-title ar-desc">
+  <title id="ar-title">Apex Rush — 3D Browser Racing</title>
+  <desc id="ar-desc">A browser racing game with multiplayer rooms, AI opponents, and optimized 3D assets. Built with Three.js, PeerJS, and WebRTC.</desc>
+  <defs>
+    <linearGradient id="ar-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="ar-top" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ar-glow" cx="88%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="ar-clip">
+      <rect x="1" y="1" width="478" height="254" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ar-clip)">
+    <rect x="1" y="1" width="478" height="254" rx="14" fill="url(#ar-bg)"/>
+    <rect x="1" y="1" width="478" height="254" rx="14" fill="url(#ar-glow)"/>
+    <rect x="20" y="1" width="320" height="1.5" fill="url(#ar-top)"/>
+
+    <!-- Background motif: minimalist speedometer gauge -->
+    <g transform="translate(332, 30)" fill="none" stroke="#F59E0B" stroke-opacity="0.20" stroke-width="1.4" stroke-linecap="round">
+      <path d="M22 92 A52 52 0 1 1 114 92"/>
+      <path d="M32 86 A40 40 0 0 1 92 40" stroke-opacity="0.12" stroke-width="4"/>
+      <!-- Tick marks -->
+      <line x1="25" y1="68" x2="34" y2="68"/>
+      <line x1="36" y1="41" x2="43" y2="48"/>
+      <line x1="68" y1="26" x2="68" y2="35"/>
+      <line x1="100" y1="41" x2="93" y2="48"/>
+      <line x1="111" y1="68" x2="102" y2="68"/>
+      <!-- Needle -->
+      <line x1="68" y1="74" x2="96" y2="49" stroke-width="2" stroke-opacity="0.34"/>
+      <circle cx="68" cy="74" r="5" fill="#F59E0B" fill-opacity="0.22"/>
+      <!-- Speed lines -->
+      <line x1="24" y1="108" x2="112" y2="108" stroke-opacity="0.12"/>
+      <line x1="40" y1="116" x2="96" y2="116" stroke-opacity="0.08"/>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="478" height="254" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Icon badge -->
+  <rect x="24" y="24" width="44" height="44" rx="10" fill="#161B22" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(34, 34)" fill="none" stroke="#F59E0B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 17a8 8 0 1 1 14 0"/>
+    <path d="M12 14l4-4"/>
+    <circle cx="12" cy="14" r="1.4" fill="#F59E0B" stroke="none"/>
+  </g>
+
+  <!-- Title & category -->
+  <text x="82" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" fill="#F0F6FC" letter-spacing="-0.3">Apex Rush</text>
+  <text x="82" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" fill="#F59E0B">3D Browser Racing</text>
+
+  <!-- Description -->
+  <text x="24" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9DA7B3">A browser racing game with multiplayer</text>
+  <text x="24" y="129" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9DA7B3">rooms, AI opponents, and optimized</text>
+  <text x="24" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9DA7B3">3D assets.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="184" x2="456" y2="184" stroke="#30363D" stroke-opacity="0.7" stroke-width="1"/>
+
+  <!-- Tech chips -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#C9D1D9">
+    <rect x="24" y="202" width="68" height="24" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="58" y="218" text-anchor="middle">Three.js</text>
+
+    <rect x="99" y="202" width="58" height="24" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="128" y="218" text-anchor="middle">PeerJS</text>
+
+    <rect x="164" y="202" width="60" height="24" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="194" y="218" text-anchor="middle">WebRTC</text>
+  </g>
+
+  <!-- Verified link indicator -->
+  <g transform="translate(368, 202)">
+    <rect x="0" y="0" width="88" height="24" rx="12" fill="#F59E0B" fill-opacity="0.10" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="38" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#F59E0B">Live App</text>
+    <path d="M71 9h4v4M75 9l-5 5" fill="none" stroke="#F59E0B" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

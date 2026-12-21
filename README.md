@@ -1,168 +1,150 @@
-<img src="./assets/ai-banner.png" alt="AI Engineering, Generative AI and Backend Development" width="100%" />
+<p align="center">
+  <img src="./assets/ai-banner.png" alt="AI Engineering, Generative AI, and Backend Development banner" width="100%" />
+</p>
 
-# Koushik Yadagiri
+<p align="center">
+  <img src="./assets/profile/identity.svg" alt="Koushik Yadagiri — AI Engineer. Python, Generative AI, Backend Development. Hyderabad, India." width="100%" />
+</p>
 
-**AI Engineer · Generative AI · Python & Backend Development**
+<p align="center">
+  I'm a Computer Science graduate with professional experience building multilingual voice AI systems. I work with Python, LLMs, AI agents, and backend applications.
+</p>
 
-I build AI applications, agent execution systems, and Python backends, with a focus on how they handle real-world inputs, failures, and execution constraints.
+<p align="center">
+  <img src="./assets/profile/availability.svg" alt="Open to opportunities. Available immediately." width="388" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/koushik-yadagiri-bb3a14218/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nagakoushikyadagiri1@gmail.com)
-[![Live Project](https://img.shields.io/badge/PromptCompiler-Live_Demo-238636?style=flat-square&logo=vercel&logoColor=white)](https://prompt-compiler-mu.vercel.app/)
-![Location](https://img.shields.io/badge/Hyderabad-India-30363D?style=flat-square)
+<p align="center">
+  <a href="https://www.linkedin.com/in/koushik-yadagiri-bb3a14218/">
+    <img src="./assets/profile/btn-linkedin.svg" alt="LinkedIn" height="38" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:nagakoushikyadagiri1@gmail.com">
+    <img src="./assets/profile/btn-email.svg" alt="Email" height="38" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://prompt-compiler-mu.vercel.app/">
+    <img src="./assets/profile/btn-live.svg" alt="PromptCompiler Live Application" height="38" />
+  </a>
+</p>
 
----
+<br />
 
-### Engineering Focus
+<p align="center">
+  <img src="./assets/sections/selected-work.svg" alt="01 — Selected Work" width="100%" />
+</p>
 
-- **Experience** — Previously worked as an AI Engineer at Sasknack AI, developing multilingual voice AI systems for e-commerce logistics.
-- **Current interests** — AI agent execution, LLM orchestration, prompt engineering, retrieval systems, and asynchronous backend processing.
-- **Availability** — 2026 Computer Science graduate, open to full-time AI, GenAI, Python, and Backend Engineering roles. Available immediately.
+<p align="center">
+  <a href="https://github.com/koushik1124/ForgeGuard">
+    <img src="./assets/projects/forgeguard.svg" alt="ForgeGuard — AI Agent Execution Runtime. Controls how AI agents execute tools through authorization policies, execution budgets, and checkpoint recovery. Python, FastAPI, SQLite, TypeScript." width="386" />
+  </a>
+  &nbsp;
+  <a href="https://prompt-compiler-mu.vercel.app/">
+    <img src="./assets/projects/promptcompiler.svg" alt="PromptCompiler — Prompt Engineering System. Analyzes user intent, selects prompting techniques, and compares original and generated prompt responses. Python, FastAPI, Groq, React." width="386" />
+  </a>
+</p>
 
----
+<p align="center">
+  <img src="./assets/projects/leadpulse.svg" alt="LeadPulse Engine — B2B Lead Automation. Automates business discovery, contact extraction, lead qualification, and personalized outreach. Python, Celery, Redis, Playwright." width="386" />
+  &nbsp;
+  <img src="./assets/projects/agentcallprotector.svg" alt="AgentCallProtector — TypeScript Library. Provides spending limits and loop detection for AI agent execution. TypeScript." width="386" />
+</p>
 
-## Selected Projects
+<p align="center">
+  <img src="./assets/projects/evidenceflow.svg" alt="EvidenceFlow — Research Automation Prototype. Retrieves PubMed literature and evaluates eligibility using deterministic screening rules. Python, Pydantic, SQLite." width="386" />
+  &nbsp;
+  <a href="https://apex-rush-tawny.vercel.app/">
+    <img src="./assets/projects/apexrush.svg" alt="Apex Rush — 3D Browser Racing. A browser racing game with multiplayer rooms, AI opponents, and optimized 3D assets. Three.js, PeerJS, WebRTC." width="386" />
+  </a>
+</p>
 
-### 01 / ForgeGuard
+<details>
+<summary><sub>Accessible project index</sub></summary>
 
-**Governed AI Agent Execution Runtime**
+<br />
 
-An execution runtime that separates LLM-generated decisions from tool authorization and execution.
+| Project | Category | Summary | Stack | Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **ForgeGuard** | AI Agent Execution Runtime | Controls how AI agents execute tools through authorization policies, execution budgets, and checkpoint recovery. | Python, FastAPI, SQLite, TypeScript | [Repository](https://github.com/koushik1124/ForgeGuard) |
+| **PromptCompiler** | Prompt Engineering System | Analyzes user intent, selects prompting techniques, and compares original and generated prompt responses. | Python, FastAPI, Groq, React | [Live App](https://prompt-compiler-mu.vercel.app/) |
+| **LeadPulse Engine** | B2B Lead Automation | Automates business discovery, contact extraction, lead qualification, and personalized outreach. | Python, Celery, Redis, Playwright | — |
+| **AgentCallProtector** | TypeScript Library | Provides spending limits and loop detection for AI agent execution. | TypeScript | — |
+| **EvidenceFlow** | Research Automation (Prototype) | Retrieves PubMed literature and evaluates eligibility using deterministic screening rules. | Python, Pydantic, SQLite | — |
+| **Apex Rush** | 3D Browser Racing | A browser racing game with multiplayer rooms, AI opponents, and optimized 3D assets. | Three.js, PeerJS, WebRTC | [Live App](https://apex-rush-tawny.vercel.app/) |
 
-> The LLM proposes actions. ForgeGuard authorizes and executes them.
+</details>
 
-- Default-deny authorization policies, typed tool validation, and workspace restrictions.
-- Execution budgets, persistent task state, checkpoints, and failure recovery.
-- Real-time execution monitoring and event replay through a React dashboard.
-- 219 backend tests and 165 frontend tests, with static type checking and linting.
+<br />
 
-`Python` `FastAPI` `Pydantic` `SQLite` `TypeScript` `React` `SSE`
+<p align="center">
+  <img src="./assets/sections/tech-stack.svg" alt="02 — Technology Stack" width="100%" />
+</p>
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/koushik1124/ForgeGuard)
+<p align="center">
+  <sub><strong>LANGUAGES</strong></sub><br />
+  <img src="https://skillicons.dev/icons?i=py,ts,js&theme=dark" alt="Python, TypeScript, JavaScript" height="44" />
+  <img src="./assets/tech/chip-sql.svg" alt="SQL" height="44" />
+</p>
 
----
+<p align="center">
+  <sub><strong>BACKEND &amp; DATABASES</strong></sub><br />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite,redis&theme=dark" alt="FastAPI, Flask, PostgreSQL, SQLite, Redis" height="44" />
+  <img src="./assets/tech/chip-celery.svg" alt="Celery" height="44" />
+</p>
 
-### 02 / PromptCompiler
+<p align="center">
+  <sub><strong>AI &amp; GENERATIVE AI</strong></sub><br />
+  <img src="./assets/tech/ai-genai.svg" alt="LangChain, LangGraph, Groq, OpenAI, Qdrant, ChromaDB" height="44" />
+</p>
 
-**Intent-Aware Prompt Engineering System**
+<p align="center">
+  <sub><strong>FRONTEND &amp; DEPLOYMENT</strong></sub><br />
+  <img src="https://skillicons.dev/icons?i=react,vite,vercel&theme=dark" alt="React, Vite, Vercel" height="44" />
+  <img src="./assets/tech/fe-extras.svg" alt="Streamlit, Render" height="44" />
+</p>
 
-A prompt engineering application that analyzes user requirements, selects an appropriate prompting technique, and constructs a task-specific prompt.
+<p align="center">
+  <sub><strong>DEVELOPMENT &amp; TESTING</strong></sub><br />
+  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" height="44" />
+  <img src="./assets/tech/testing-extras.svg" alt="Pytest, Playwright, Ruff, Mypy" height="44" />
+</p>
 
-- Combines structured intent analysis with deterministic technique selection.
-- Limits assisted prompt generation to a maximum of two LLM calls.
-- Handles provider failures through deterministic fallbacks and execution diagnostics.
-- Allows users to compare responses from original and generated prompts side by side.
+<br />
 
-`Python` `FastAPI` `Pydantic` `Groq API` `React` `Vite` `Pytest`
-
-[![Live Demo](https://img.shields.io/badge/Live_Application-238636?style=flat-square&logo=vercel&logoColor=white)](https://prompt-compiler-mu.vercel.app/)
-![Backend](https://img.shields.io/badge/Backend-Render-30363D?style=flat-square&logo=render&logoColor=white)
-![Frontend](https://img.shields.io/badge/Frontend-Vercel-30363D?style=flat-square&logo=vercel&logoColor=white)
-
----
-
-### 03 / LeadPulse Engine
-
-**B2B Lead Generation and Automation**
-
-A backend automation system that handles business discovery, contact extraction, lead qualification, and personalized outreach.
-
-- Automated web crawling and contact extraction using Playwright.
-- Background task processing with Celery and Redis.
-- Email verification, LLM-based lead scoring, and outreach generation.
-- Google Sheets synchronization for lead management.
-
-`Python` `FastAPI` `Celery` `Redis` `Playwright` `PostgreSQL` `SQLAlchemy`
-
----
-
-## Other Engineering Work
-
-| Project | Engineering Focus | Stack |
-| :--- | :--- | :--- |
-| **AgentCallProtector** | Open-source library for controlling AI agent spending and detecting execution loops. | TypeScript |
-| **EvidenceFlow** | Multi-agent research prototype with PubMed retrieval, deterministic eligibility checks, approval fingerprinting, and a delivery ledger. | Python, Pydantic, SQLite |
-| [**LLM Observability Platform**](https://github.com/koushik1124/LLM-Observability) | Semantic caching, model routing, response evaluation, and cost and latency monitoring. | FastAPI, ChromaDB, Groq |
-| [**Apex Rush**](https://apex-rush-tawny.vercel.app/) | Browser-based 3D racing game with multiplayer rooms, AI opponents, and optimized GLB assets. | Three.js, PeerJS, WebRTC |
-
----
-
-## Technical Stack
-
-#### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-
-#### AI & Generative AI
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-30363D?style=flat-square)
-
-`LLM Integration` · `AI Agents` · `Prompt Engineering` · `RAG` · `Vector Search` · `Reranking` · `LLM Evaluation`
-
-#### Backend & Databases
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-30363D?style=flat-square&logo=flask&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-B22222?style=flat-square&logo=sqlalchemy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-#### Frontend & Deployment
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-30363D?style=flat-square&logo=threedotjs&logoColor=white)
-![Render](https://img.shields.io/badge/Render-30363D?style=flat-square&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-181717?style=flat-square&logo=vercel&logoColor=white)
-
-#### Testing & Development Tools
-
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-261230?style=flat-square&logo=ruff&logoColor=white)
-![Mypy](https://img.shields.io/badge/Mypy-2A6DB2?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
----
-
-## GitHub Analytics
+<p align="center">
+  <img src="./assets/sections/github-activity.svg" alt="03 — GitHub Activity" width="100%" />
+</p>
 
 <p align="center">
   <img
-    width="54%"
-    src="https://github-readme-stats.vercel.app/api?username=koushik1124&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&hide_rank=true"
-    alt="Koushik's GitHub statistics"
+    width="425"
+    src="https://github-readme-stats.vercel.app/api?username=koushik1124&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=22D3EE&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=12&hide_rank=true&disable_animations=true"
+    alt="Koushik Yadagiri GitHub statistics"
   />
+  &nbsp;
   <img
-    width="41%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=koushik1124&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6"
+    width="335"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=koushik1124&layout=compact&theme=github_dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&border_color=30363D&border_radius=12&langs_count=6&disable_animations=true"
     alt="Most used programming languages"
   />
 </p>
 
----
+<br />
 
 <p align="center">
-  <sub>
-    <a href="https://www.linkedin.com/in/koushik-yadagiri-bb3a14218/">LinkedIn</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:nagakoushikyadagiri1@gmail.com">Email</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://prompt-compiler-mu.vercel.app/">PromptCompiler</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/koushik1124?tab=repositories">All Repositories</a>
-  </sub>
+  <img src="./assets/sections/connect.svg" alt="04 — Connect" width="100%" />
+</p>
+
+<p align="center">
+  Open to full-time opportunities in AI Engineering, Python Development, and Backend Engineering.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/koushik-yadagiri-bb3a14218/">
+    <img src="./assets/profile/btn-linkedin.svg" alt="LinkedIn" height="38" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:nagakoushikyadagiri1@gmail.com">
+    <img src="./assets/profile/btn-email.svg" alt="Email" height="38" />
+  </a>
 </p>
